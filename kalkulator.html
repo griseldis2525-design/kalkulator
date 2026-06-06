@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beli vs Nabung?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#293040",
+                      "tertiary-fixed": "#ffddb8",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#141b2b",
+                      "secondary-fixed-dim": "#4edea3",
+                      "surface-container-lowest": "#ffffff",
+                      "surface": "#f9f9ff",
+                      "inverse-primary": "#adc6ff",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-low": "#f1f3ff",
+                      "background": "#f9f9ff",
+                      "tertiary": "#825100",
+                      "inverse-on-surface": "#edf0ff",
+                      "surface-container": "#e9edff",
+                      "primary": "#0058be",
+                      "secondary-container": "#6cf8bb",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#adc6ff",
+                      "primary-fixed": "#d8e2ff",
+                      "on-tertiary-container": "#fffbff",
+                      "surface-tint": "#005ac2",
+                      "tertiary-container": "#a36700",
+                      "on-primary-container": "#fefcff",
+                      "surface-container-high": "#e1e8fd",
+                      "on-secondary-fixed-variant": "#005236",
+                      "on-tertiary-fixed": "#2a1700",
+                      "secondary": "#006c49",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#6ffbbe",
+                      "surface-variant": "#dce2f7",
+                      "surface-dim": "#d3daef",
+                      "on-secondary-container": "#00714d",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "surface-container-highest": "#dce2f7",
+                      "on-surface-variant": "#424754",
+                      "error": "#ba1a1a",
+                      "primary-container": "#2170e4",
+                      "outline": "#727785",
+                      "on-error-container": "#93000a",
+                      "outline-variant": "#c2c6d6",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed": "#001a42",
+                      "on-secondary-fixed": "#002113",
+                      "on-background": "#141b2b",
+                      "surface-bright": "#f9f9ff",
+                      "on-primary-fixed-variant": "#004395"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "32px",
+                      "xl": "48px",
+                      "xs": "8px",
+                      "md": "24px",
+                      "base": "4px",
+                      "container-margin": "20px",
+                      "gutter": "16px",
+                      "sm": "16px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Sora"
+                      ],
+                      "headline-lg-mobile": [
+                              "Sora"
+                      ],
+                      "label-bold": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Sora"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Sora"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        .filled-icon {
+             font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background docked full-width top-0 sticky z-50 flat no shadows flex justify-between items-center px-container-margin py-sm w-full max-w-7xl mx-auto">
+<button aria-label="Wallet" class="text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity Active: scale-95 transition-transform">
+<span class="material-symbols-outlined font-headline-md text-headline-md" data-icon="account_balance_wallet">account_balance_wallet</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary dark:text-primary-fixed-dim">Beli vs Nabung?</h1>
+<button aria-label="Notifications" class="text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity Active: scale-95 transition-transform">
+<span class="material-symbols-outlined font-headline-md text-headline-md" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="flex-grow flex flex-col items-center w-full pb-[100px] md:pb-0">
+<!-- Hero Section -->
+<section class="w-full max-w-7xl px-container-margin py-xl flex flex-col items-center text-center">
+<div class="relative w-full max-w-3xl rounded-xl overflow-hidden shadow-sm bg-surface-container-lowest mb-lg p-lg border border-surface-variant flex flex-col items-center justify-center min-h-[300px]">
+<h2 class="font-display text-display text-primary mb-md">Hitung Dulu Sebelum Checkout.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-lg">
+                    Jangan biarkan dompetmu menangis. Bandingkan keinginan belanjamu dengan potensi tabunganmu sekarang.
+                </p>
+<div class="flex flex-col sm:flex-row gap-gutter w-full sm:w-auto">
+<button class="bg-primary text-on-primary font-label-bold text-label-bold py-sm px-lg rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm">
+                        Coba Kalkulator Sekarang
+                    </button>
+<button class="bg-surface-container text-primary font-label-bold text-label-bold py-sm px-lg rounded-full hover:bg-surface-container-high transition-colors shadow-sm border border-outline-variant">
+                        Daftar Gratis
+                    </button>
+</div>
+</div>
+</section>
+<!-- Quick Start / Calculator Preview -->
+<section class="w-full max-w-7xl px-container-margin py-lg flex flex-col items-center">
+<h3 class="font-headline-lg text-headline-lg md:font-headline-lg md:text-headline-lg font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-lg text-center">Simulasi Cepat</h3>
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Beli Card -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant flex flex-col">
+<div class="flex items-center gap-xs mb-md">
+<span class="material-symbols-outlined text-outline font-headline-md text-headline-md" data-icon="shopping_bag">shopping_bag</span>
+<h4 class="font-headline-md text-headline-md text-on-surface">Beli Barang</h4>
+</div>
+<div class="mb-sm">
+<label class="font-label-bold text-label-bold text-on-surface-variant block mb-base">Harga Barang (Rp)</label>
+<input class="w-full rounded-[1rem] border-outline-variant p-[16px] font-body-md text-body-md bg-surface text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" readonly="" type="text" value="1.500.000"/>
+</div>
+<div class="mt-auto pt-sm">
+<p class="font-body-md text-body-md text-error">Dompet berkurang instan.</p>
+</div>
+</div>
+<!-- Nabung Card -->
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-secondary-container flex flex-col relative overflow-hidden">
+<div class="absolute inset-0 bg-secondary-container opacity-10 pointer-events-none"></div>
+<div class="flex items-center gap-xs mb-md relative z-10">
+<span class="material-symbols-outlined text-secondary font-headline-md text-headline-md filled-icon" data-icon="savings">savings</span>
+<h4 class="font-headline-md text-headline-md text-secondary">Nabung Saja</h4>
+</div>
+<div class="mb-sm relative z-10">
+<label class="font-label-bold text-label-bold text-on-surface-variant block mb-base">Bunga per Tahun (%)</label>
+<input class="w-full rounded-[1rem] border-outline-variant p-[16px] font-body-md text-body-md bg-surface text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none" readonly="" type="text" value="5%"/>
+</div>
+<div class="mt-auto pt-sm relative z-10">
+<p class="font-body-md text-body-md text-secondary font-bold">Jadi Rp 1.575.000 dalam setahun.</p>
+</div>
+</div>
+</div>
+<div class="mt-lg w-full max-w-4xl flex justify-center">
+<div class="bg-tertiary-container text-on-tertiary-container rounded-lg py-xs px-sm font-label-bold text-label-sm shadow-sm flex items-center gap-base">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="warning" style="font-size: 16px;">warning</span>
+                     Yakin mau beli sekarang?
+                 </div>
+</div>
+</section>
+<!-- Value Props -->
+<section class="w-full max-w-7xl px-container-margin py-xl flex flex-col items-center">
+<h3 class="font-headline-lg text-headline-lg md:font-headline-lg md:text-headline-lg font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xl text-center">Kenapa Beli vs Nabung?</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-lg w-full">
+<!-- Prop 1 -->
+<div class="flex flex-col items-center text-center bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined font-headline-lg text-headline-lg" data-icon="block">block</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs">Bebas Boncos</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Hentikan kebiasaan impulse buying yang merugikan.</p>
+</div>
+<!-- Prop 2 -->
+<div class="flex flex-col items-center text-center bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant">
+<div class="w-16 h-16 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined font-headline-lg text-headline-lg filled-icon" data-icon="school">school</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs">Literasi Keuangan</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Belajar mengelola uang dengan cara yang menyenangkan.</p>
+</div>
+<!-- Prop 3 -->
+<div class="flex flex-col items-center text-center bg-surface-container-lowest p-md rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant">
+<div class="w-16 h-16 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-sm">
+<span class="material-symbols-outlined font-headline-lg text-headline-lg" data-icon="sports_esports">sports_esports</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-xs">Gamifikasi</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Kumpulkan poin dan capai target tabunganmu.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only based on layout logic, showing Beranda as active) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-lg shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] bg-surface-container dark:bg-surface-container-low fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2">
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-secondary-fixed rounded-xl px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors Active: scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined font-headline-md text-headline-md text-primary" data-icon="home">home</span>
+<span class="font-label-bold text-label-sm">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors Active: scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined font-headline-md text-headline-md text-primary" data-icon="calculate">calculate</span>
+<span class="font-label-bold text-label-sm">Kalkulator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors Active: scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined font-headline-md text-headline-md text-primary" data-icon="analytics">analytics</span>
+<span class="font-label-bold text-label-sm">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors Active: scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined font-headline-md text-headline-md text-primary" data-icon="person">person</span>
+<span class="font-label-bold text-label-sm">Profil</span>
+</a>
+</nav>
+</body></html><!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kalkulator Pintar - Beli vs Nabung?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#293040",
+                        "tertiary-fixed": "#ffddb8",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#141b2b",
+                        "secondary-fixed-dim": "#4edea3",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-low": "#f1f3ff",
+                        "background": "#f9f9ff",
+                        "tertiary": "#825100",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container": "#e9edff",
+                        "primary": "#0058be",
+                        "secondary-container": "#6cf8bb",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-tint": "#005ac2",
+                        "tertiary-container": "#a36700",
+                        "on-primary-container": "#fefcff",
+                        "surface-container-high": "#e1e8fd",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary": "#006c49",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#6ffbbe",
+                        "surface-variant": "#dce2f7",
+                        "surface-dim": "#d3daef",
+                        "on-secondary-container": "#00714d",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "surface-container-highest": "#dce2f7",
+                        "on-surface-variant": "#424754",
+                        "error": "#ba1a1a",
+                        "primary-container": "#2170e4",
+                        "outline": "#727785",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c2c6d6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001a42",
+                        "on-secondary-fixed": "#002113",
+                        "on-background": "#141b2b",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "32px",
+                        "xl": "48px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "base": "4px",
+                        "container-margin": "20px",
+                        "gutter": "16px",
+                        "sm": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Sora"],
+                        "headline-lg-mobile": ["Sora"],
+                        "label-bold": ["Inter"],
+                        "headline-lg": ["Sora"],
+                        "body-md": ["Inter"],
+                        "display": ["Sora"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col pb-24">
+<!-- TopAppBar -->
+<header class="bg-background docked full-width top-0 sticky z-50 flat no shadows flex justify-between items-center px-container-margin py-sm w-full max-w-7xl mx-auto md:hidden">
+<div class="flex items-center gap-4 hover:opacity-80 transition-opacity cursor-pointer active:scale-95 transition-transform text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary">Beli vs Nabung?</h1>
+<div class="flex items-center gap-4 hover:opacity-80 transition-opacity cursor-pointer active:scale-95 transition-transform text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl" data-icon="notifications">notifications</span>
+</div>
+</header>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<header class="hidden md:flex bg-background top-0 sticky z-50 flat no shadows justify-between items-center px-container-margin py-sm w-full max-w-7xl mx-auto">
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary">Beli vs Nabung?</h1>
+<nav class="flex gap-8">
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80 transition-opacity flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="home">home</span>Beranda</a>
+<a class="font-label-bold text-label-bold text-primary flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="calculate" style="font-variation-settings: 'FILL' 1;">calculate</span>Kalkulator</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80 transition-opacity flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="analytics">analytics</span>Dashboard</a>
+<a class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80 transition-opacity flex items-center gap-2" href="#"><span class="material-symbols-outlined" data-icon="person">person</span>Profil</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:opacity-80 transition-opacity" data-icon="notifications">notifications</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-container-margin pt-md">
+<div class="mb-lg">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs">Kalkulator Pintar</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Simulasikan target tabunganmu. Beli sekarang atau nabung dulu?</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-md items-start">
+<!-- Input Section (Left Column on Desktop) -->
+<div class="lg:col-span-7 space-y-md">
+<!-- Bento Card: Item Details -->
+<div class="bg-surface-container-lowest rounded shadow-[0px_4px_20px_rgba(0,0,0,0.05)] p-sm md:p-md">
+<h3 class="font-label-bold text-label-bold text-on-surface mb-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+                        Detail Barang Impian
+                    </h3>
+<div class="space-y-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="item_name">Nama Barang</label>
+<input class="w-full bg-surface text-on-surface font-body-md text-body-md rounded p-4 border-none outline-none focus:ring-2 focus:ring-primary transition-shadow" id="item_name" placeholder="Contoh: AirPods Pro" type="text" value="Sepeda Lipat"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="item_price">Harga Barang (Rp)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 transform -translate-y-1/2 font-body-md text-body-md text-on-surface-variant">Rp</span>
+<input class="w-full bg-surface text-on-surface font-body-md text-body-md rounded p-4 pl-12 border-none outline-none focus:ring-2 focus:ring-primary transition-shadow" id="item_price" placeholder="0" type="number" value="3500000"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Card: Saving Details -->
+<div class="bg-surface-container-lowest rounded shadow-[0px_4px_20px_rgba(0,0,0,0.05)] p-sm md:p-md">
+<h3 class="font-label-bold text-label-bold text-on-surface mb-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="savings">savings</span>
+                        Kondisi Tabungan
+                    </h3>
+<div class="space-y-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="current_savings">Tabungan Saat Ini (Rp)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 transform -translate-y-1/2 font-body-md text-body-md text-on-surface-variant">Rp</span>
+<input class="w-full bg-surface text-on-surface font-body-md text-body-md rounded p-4 pl-12 border-none outline-none focus:ring-2 focus:ring-primary transition-shadow" id="current_savings" placeholder="0" type="number" value="500000"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs" for="daily_target">Target Tabungan Harian (Rp)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 transform -translate-y-1/2 font-body-md text-body-md text-on-surface-variant">Rp</span>
+<input class="w-full bg-surface text-on-surface font-body-md text-body-md rounded p-4 pl-12 border-none outline-none focus:ring-2 focus:ring-primary transition-shadow" id="daily_target" placeholder="0" type="number" value="50000"/>
+</div>
+<div class="mt-3 flex gap-2 flex-wrap">
+<button class="bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1.5 rounded-full hover:bg-surface-dim transition-colors">+10k</button>
+<button class="bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1.5 rounded-full hover:bg-surface-dim transition-colors">+20k</button>
+<button class="bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-3 py-1.5 rounded-full hover:bg-surface-dim transition-colors">+50k</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Result Section (Right Column on Desktop) -->
+<div class="lg:col-span-5 relative">
+<!-- Sticky wrapper for desktop -->
+<div class="sticky top-[100px] space-y-md">
+<!-- Result Card -->
+<div class="bg-primary text-on-primary rounded-lg shadow-[0px_8px_30px_rgba(0,88,190,0.2)] p-md overflow-hidden relative">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-primary-fixed opacity-20 rounded-full blur-2xl"></div>
+<div class="absolute bottom-0 left-0 -mb-8 -ml-8 w-24 h-24 bg-secondary opacity-30 rounded-full blur-xl"></div>
+<div class="relative z-10 text-center mb-md">
+<span class="material-symbols-outlined text-4xl mb-xs text-primary-fixed" data-icon="event_available">event_available</span>
+<h3 class="font-label-bold text-label-bold text-primary-fixed mb-1">Estimasi Tanggal Tercapai</h3>
+<div class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-extrabold" id="result_date">15 Oktober 2024</div>
+<p class="font-body-md text-body-md text-primary-fixed mt-1">Hanya <strong class="text-on-primary">60 hari</strong> lagi!</p>
+</div>
+<!-- Progress Section inside result -->
+<div class="bg-on-primary-fixed-variant bg-opacity-20 rounded p-sm relative z-10">
+<div class="flex justify-between font-label-sm text-label-sm text-primary-fixed mb-xs">
+<span>Terkumpul: Rp500.000</span>
+<span>Kekurangan: Rp3.000.000</span>
+</div>
+<div class="w-full bg-on-primary-fixed bg-opacity-30 rounded-full h-3 mb-xs overflow-hidden">
+<div class="bg-secondary-fixed h-3 rounded-full" style="width: 14%"></div>
+</div>
+<div class="text-right font-label-bold text-label-bold text-secondary-fixed">14%</div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-secondary text-on-secondary font-label-bold text-label-bold py-4 rounded-full shadow-sm hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+                        Lihat Analisis Simulasi
+                    </button>
+<!-- Secondary Action / Disclaimer -->
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+                        Estimasi ini berasumsi kamu menabung setiap hari.
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-lg shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] bg-surface-container fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="home">home</span>
+<span class="font-label-bold text-label-sm">Beranda</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="calculate" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="font-label-bold text-label-sm">Kalkulator</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="analytics">analytics</span>
+<span class="font-label-bold text-label-sm">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" data-icon="person">person</span>
+<span class="font-label-bold text-label-sm">Profil</span>
+</a>
+</nav>
+</body></html><!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hasil Simulasi - Beli vs Nabung?</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#293040",
+                    "tertiary-fixed": "#ffddb8",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#141b2b",
+                    "secondary-fixed-dim": "#4edea3",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9ff",
+                    "inverse-primary": "#adc6ff",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "surface-container-low": "#f1f3ff",
+                    "background": "#f9f9ff",
+                    "tertiary": "#825100",
+                    "inverse-on-surface": "#edf0ff",
+                    "surface-container": "#e9edff",
+                    "primary": "#0058be",
+                    "secondary-container": "#6cf8bb",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#adc6ff",
+                    "primary-fixed": "#d8e2ff",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-tint": "#005ac2",
+                    "tertiary-container": "#a36700",
+                    "on-primary-container": "#fefcff",
+                    "surface-container-high": "#e1e8fd",
+                    "on-secondary-fixed-variant": "#005236",
+                    "on-tertiary-fixed": "#2a1700",
+                    "secondary": "#006c49",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#6ffbbe",
+                    "surface-variant": "#dce2f7",
+                    "surface-dim": "#d3daef",
+                    "on-secondary-container": "#00714d",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "surface-container-highest": "#dce2f7",
+                    "on-surface-variant": "#424754",
+                    "error": "#ba1a1a",
+                    "primary-container": "#2170e4",
+                    "outline": "#727785",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#c2c6d6",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#001a42",
+                    "on-secondary-fixed": "#002113",
+                    "on-background": "#141b2b",
+                    "surface-bright": "#f9f9ff",
+                    "on-primary-fixed-variant": "#004395"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "32px",
+                    "xl": "48px",
+                    "xs": "8px",
+                    "md": "24px",
+                    "base": "4px",
+                    "container-margin": "20px",
+                    "gutter": "16px",
+                    "sm": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Sora"],
+                    "headline-lg-mobile": ["Sora"],
+                    "label-bold": ["Inter"],
+                    "headline-lg": ["Sora"],
+                    "body-md": ["Inter"],
+                    "display": ["Sora"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { background-color: #f9f9ff; }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+        @media (min-width: 768px) {
+            .bento-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .span-2 {
+                grid-column: span 2;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background pb-32">
+<!-- TopAppBar -->
+<header class="bg-background flex justify-between items-center px-container-margin py-sm w-full max-w-7xl mx-auto full-width top-0 sticky z-50">
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary">Hasil Simulasi</h1>
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">share</span>
+</button>
+</header>
+<main class="px-container-margin mt-md max-w-7xl mx-auto">
+<!-- Hero Summary -->
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs">IPhone 15 Pro</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Harga: Rp 20.000.000</p>
+</div>
+<div class="bento-grid">
+<!-- Comparison Card: Beli Sekarang -->
+<div class="bg-surface-container-lowest rounded-lg p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant/50 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-2 bg-error"></div>
+<div class="flex items-center gap-2 mb-sm">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">credit_card</span>
+<h3 class="font-headline-md text-headline-md text-error">Beli Sekarang (Cicil)</h3>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Total Bayar</span>
+<span class="font-label-bold text-label-bold text-on-surface">Rp 24.500.000</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Bunga &amp; Biaya</span>
+<span class="font-label-bold text-label-bold text-error">+ Rp 4.500.000</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Durasi Lunas</span>
+<span class="font-label-bold text-label-bold text-on-surface">12 Bulan</span>
+</div>
+<div class="bg-error-container rounded p-3 mt-4 flex items-start gap-2">
+<span class="material-symbols-outlined text-on-error-container text-[20px]">warning</span>
+<p class="font-label-sm text-label-sm text-on-error-container">Risiko terlilit hutang jika ada keperluan mendadak.</p>
+</div>
+</div>
+</div>
+<!-- Comparison Card: Nabung -->
+<div class="bg-surface-container-lowest rounded-lg p-md shadow-[0px_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant/50 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-2 bg-secondary"></div>
+<div class="flex items-center gap-2 mb-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">savings</span>
+<h3 class="font-headline-md text-headline-md text-secondary">Nabung Dulu</h3>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Total Bayar</span>
+<span class="font-label-bold text-label-bold text-on-surface">Rp 20.000.000</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Bunga &amp; Biaya</span>
+<span class="font-label-bold text-label-bold text-secondary">Rp 0 (Bebas!)</span>
+</div>
+<div class="flex justify-between items-center pb-2 border-b border-surface-variant">
+<span class="font-body-md text-body-md text-on-surface-variant">Durasi Kumpul</span>
+<span class="font-label-bold text-label-bold text-on-surface">10 Bulan</span>
+</div>
+<div class="bg-secondary-container rounded p-3 mt-4 flex items-start gap-2">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]">check_circle</span>
+<p class="font-label-sm text-label-sm text-on-secondary-container">Uang aman, pikiran tenang, tidak ada beban bulanan.</p>
+</div>
+</div>
+</div>
+<!-- Reality Check Card -->
+<div class="bg-primary text-on-primary rounded-lg p-md shadow-md span-2 flex flex-col md:flex-row items-center gap-md">
+<div class="flex-shrink-0 bg-on-primary text-primary rounded-full p-3 h-16 w-16 flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">local_cafe</span>
+</div>
+<div class="flex-1 text-center md:text-left">
+<h3 class="font-headline-md text-headline-md mb-xs">Reality Check!</h3>
+<p class="font-body-md text-body-md text-primary-fixed">Skip 5 kopi kekinian seminggu, kamu bisa nabung lebih cepat <strong>2 bulan</strong>!</p>
+</div>
+</div>
+</div>
+<!-- Conversion CTA -->
+<div class="mt-xl text-center">
+<button class="bg-secondary text-on-secondary font-label-bold text-label-bold py-4 px-8 rounded-full shadow-md hover:opacity-90 transition-opacity w-full md:w-auto">
+                Simpan Target &amp; Pantau Progres
+            </button>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-3">Mulai perjalanan nabungmu sekarang.</p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2 bg-surface-container shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] rounded-t-lg z-50 md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-bold text-label-sm">Beranda</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">calculate</span>
+<span class="font-label-bold text-label-sm">Kalkulator</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">analytics</span>
+<span class="font-label-bold text-label-sm">Dashboard</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-bold text-label-sm">Profil</span>
+</button>
+</nav>
+</body></html><!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beli vs Nabung? - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#293040",
+                        "tertiary-fixed": "#ffddb8",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#141b2b",
+                        "secondary-fixed-dim": "#4edea3",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9ff",
+                        "inverse-primary": "#adc6ff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-low": "#f1f3ff",
+                        "background": "#f9f9ff",
+                        "tertiary": "#825100",
+                        "inverse-on-surface": "#edf0ff",
+                        "surface-container": "#e9edff",
+                        "primary": "#0058be",
+                        "secondary-container": "#6cf8bb",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#adc6ff",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-tint": "#005ac2",
+                        "tertiary-container": "#a36700",
+                        "on-primary-container": "#fefcff",
+                        "surface-container-high": "#e1e8fd",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary": "#006c49",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#6ffbbe",
+                        "surface-variant": "#dce2f7",
+                        "surface-dim": "#d3daef",
+                        "on-secondary-container": "#00714d",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "surface-container-highest": "#dce2f7",
+                        "on-surface-variant": "#424754",
+                        "error": "#ba1a1a",
+                        "primary-container": "#2170e4",
+                        "outline": "#727785",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c2c6d6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001a42",
+                        "on-secondary-fixed": "#002113",
+                        "on-background": "#141b2b",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary-fixed-variant": "#004395"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "32px",
+                        "xl": "48px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "base": "4px",
+                        "container-margin": "20px",
+                        "gutter": "16px",
+                        "sm": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Sora"],
+                        "headline-lg-mobile": ["Sora"],
+                        "label-bold": ["Inter"],
+                        "headline-lg": ["Sora"],
+                        "body-md": ["Inter"],
+                        "display": ["Sora"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for horizontal scrolling containers */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen pb-24 md:pb-8">
+<!-- TopAppBar -->
+<header class="bg-background docked full-width top-0 sticky z-50 flex justify-between items-center px-container-margin py-sm w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<h1 class="font-headline-md text-headline-md font-extrabold text-primary">Beli vs Nabung?</h1>
+</div>
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</button>
+</header>
+<main class="max-w-7xl mx-auto px-container-margin py-md space-y-lg">
+<!-- Greeting -->
+<section>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Dashboard Kamu ✨</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Lacak mimpimu, rayakan progresmu!</p>
+</section>
+<!-- Bento Grid: Stats & Visual Progress Tracker -->
+<section class="grid grid-cols-2 gap-sm md:grid-cols-4 md:gap-md">
+<!-- Main Circular Progress Tracker (Spans 2 cols on mobile, 2 on desktop) -->
+<div class="col-span-2 bg-surface-container-lowest shadow-[0px_4px_20px_rgba(0,0,0,0.05)] rounded-lg p-md flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-fixed rounded-full opacity-50 blur-2xl"></div>
+<h3 class="font-label-bold text-label-bold text-on-surface-variant mb-4 self-start">Skor Nabung Bulan Ini</h3>
+<div class="relative w-40 h-40">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<!-- Background track -->
+<circle class="text-surface-variant" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="12"></circle>
+<!-- Progress stroke (75%) -->
+<circle class="text-secondary-fixed-dim" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="62.8" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display text-display text-on-surface">75<span class="text-2xl">%</span></span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">On Track! 🚀</span>
+</div>
+</div>
+</div>
+<!-- Quick Stats Bento Stack -->
+<div class="col-span-2 grid grid-cols-2 gap-sm md:col-span-2">
+<!-- Total Tabungan -->
+<div class="col-span-2 bg-primary text-on-primary rounded-lg p-sm flex flex-col justify-between shadow-[0px_4px_20px_rgba(0,0,0,0.05)] relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-xs mb-2 relative z-10">
+<span class="material-symbols-outlined text-primary-fixed" style="font-variation-settings: 'FILL' 1;">savings</span>
+<span class="font-label-bold text-label-bold text-primary-fixed">Total Tabungan</span>
+</div>
+<div class="relative z-10">
+<div class="font-headline-md text-headline-md">Rp 4.500.000</div>
+<div class="font-label-sm text-label-sm text-primary-fixed mt-1">+Rp 500k dari bulan lalu</div>
+</div>
+</div>
+<!-- Target Selesai -->
+<div class="col-span-1 bg-secondary-container text-on-secondary-container rounded-lg p-sm flex flex-col justify-center items-center text-center shadow-[0px_4px_20px_rgba(0,0,0,0.05)]">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+<span class="font-headline-md text-headline-md">3</span>
+<span class="font-label-sm text-label-sm font-bold mt-1">Target<br/>Selesai</span>
+</div>
+<!-- Keputusan Bijak -->
+<div class="col-span-1 bg-tertiary-fixed text-on-tertiary-fixed rounded-lg p-sm flex flex-col justify-center items-center text-center shadow-[0px_4px_20px_rgba(0,0,0,0.05)]">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">psychology_alt</span>
+<span class="font-headline-md text-headline-md">12</span>
+<span class="font-label-sm text-label-sm font-bold mt-1">Impuls<br/>Tertahan</span>
+</div>
+</div>
+</section>
+<!-- Active Targets List -->
+<section>
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Target Aktif 🎯</h3>
+<button class="font-label-bold text-label-bold text-primary hover:text-primary-container transition-colors">Lihat Semua</button>
+</div>
+<div class="space-y-sm">
+<!-- Target Item 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-sm shadow-[0px_4px_20px_rgba(0,0,0,0.05)] flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-variant flex-shrink-0 bg-cover bg-center" data-alt="A clean, minimalist high-resolution product shot of white wireless earbuds sitting in their open charging case, placed against a soft, bright off-white background. The lighting is high-key and studio-quality, casting subtle, elegant shadows that highlight the sleek, modern curves of the tech gadget. The overall aesthetic is premium, Gen Z lifestyle-focused, and matches a bright, optimistic light-mode digital interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAg9t8t-9h9uhlDoc1h0ghavlc_IWe_0kA-gdNg9koeT9bp-NTtVmhblZn91_bM049ZA9I5sirn6-y07IXkklfNzweBLsTfV_u2HXFpNx-RkThcUt1XXEhypO4KdoaLAtL7Ww2zaU9HZSHnTllmwETGEz35HrdPnTuksKaKe5RRAYAzxmchFEsWbnkhldMlYOBs9uRexAWmMj7es9pH3Jq8Si7Y9hI20BbK12fimaqMI23DYXdFS7jBzd3Y2GoY87ApmM1SFCK-k0L');"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-bold text-label-bold text-on-surface">AirPods Pro</span>
+<span class="font-label-bold text-label-bold text-primary">80%</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2">Rp 2.400.000 / Rp 3.000.000</div>
+<!-- Progress Bar -->
+<div class="h-3 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed-dim rounded-full transition-all duration-1000 ease-out" style="width: 80%;"></div>
+</div>
+</div>
+</div>
+<!-- Target Item 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-sm shadow-[0px_4px_20px_rgba(0,0,0,0.05)] flex items-center gap-md">
+<div class="w-16 h-16 rounded-xl bg-surface-variant flex-shrink-0 bg-cover bg-center" data-alt="A vibrant, high-energy photograph capturing the blurred, colorful lights and enthusiastic crowd of a live music concert. The scene is illuminated with bright magenta, electric blue, and warm amber spotlights piercing through a slight atmospheric haze. The image evokes excitement, youth culture, and a rewarding experiential lifestyle, perfectly suited for a vibrant, modern goal-tracking application." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAY7_PLUeyHSoAd5BhzAFAOEUzpeMDDyzHgDHSuuRYKHyf1nc0dBlKn9VoSWxlQ4raRXSs_N9LADB84D2cKPrHxWOOeCBnaRvx-_TsNp90lufiesSCNR23dc50uEzAMbzGgFrPmfFW6DfXfaEOqvXtNHD01XG1iy8M4TfE5NMJgc5IZV7dJoSVNYTcYpvzd065gtHJO_ALXgAnId6LsHXl8qzjb6NJ19YyJzrxtY-KCvLDVh5H6DGwcVQZX4AyadG1pWikuANF5gurT');"></div>
+<div class="flex-grow">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-bold text-label-bold text-on-surface">Tiket Konser</span>
+<span class="font-label-bold text-label-bold text-primary">30%</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant mb-2">Rp 600.000 / Rp 2.000.000</div>
+<!-- Progress Bar -->
+<div class="h-3 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000 ease-out" style="width: 30%;"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements Section -->
+<section>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Pencapaian 🏆</h3>
+<div class="flex gap-sm overflow-x-auto no-scrollbar pb-xs snap-x">
+<!-- Badge 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-lg p-sm min-w-[120px] flex flex-col items-center text-center snap-start shadow-sm">
+<div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface leading-tight">Budget Beginner</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Level 1</span>
+</div>
+<!-- Badge 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-lg p-sm min-w-[120px] flex flex-col items-center text-center snap-start shadow-sm">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface leading-tight">Smart Saver</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Level 2</span>
+</div>
+<!-- Badge 3 (Locked) -->
+<div class="bg-surface opacity-60 border border-outline-variant/30 rounded-lg p-sm min-w-[120px] flex flex-col items-center text-center snap-start">
+<div class="w-12 h-12 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+<span class="font-label-bold text-label-bold text-on-surface leading-tight">Impulse Guru</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Terkunci</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-4 pt-2 shadow-[0px_-4px_20px_rgba(0,0,0,0.05)] bg-surface-container rounded-t-lg z-50 md:hidden">
+<!-- Beranda -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-bold text-label-sm mt-1">Beranda</span>
+</a>
+<!-- Kalkulator -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">calculate</span>
+<span class="font-label-bold text-label-sm mt-1">Kalkulator</span>
+</a>
+<!-- Dashboard (Active) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-bold text-label-sm mt-1">Dashboard</span>
+</a>
+<!-- Profil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-bold text-label-sm mt-1">Profil</span>
+</a>
+</nav>
+<!-- Simple JS for micro-interactions if needed -->
+<script>
+        // Example: Add slight delay to progress bars loading for visual flair
+        document.addEventListener('DOMContentLoaded', () => {
+            const progressBars = document.querySelectorAll('.bg-secondary-fixed-dim, .bg-primary');
+            progressBars.forEach(bar => {
+                const targetWidth = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = targetWidth;
+                }, 100);
+            });
+        });
+    </script>
+</body></html>
